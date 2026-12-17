@@ -1,0 +1,3 @@
+https://www.ever.co.id/
+{'stage': 'Assinatura ao centro, tríptico fotográfico e abertura progressiva do painel central.', 'source': 'Apresentação dos serviços com revelação por interação e rolagem', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [3998429, 3993449, 1319460], 'progress': 'scroll 0–85vh reversível', 'catalog': 'C', 'applied': 'C'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/barbearia-do-le-taubate/motion. 

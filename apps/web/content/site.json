@@ -1,0 +1,27 @@
+{
+  "brand": "Barbearia do Lê",
+  "sub": "Jardim Baronesa",
+  "title": "Do seu jeito.",
+  "desc": "O corte começa na conversa. Mande uma referência e combine um horário com o Lê.",
+  "cta": "Consultar horários",
+  "section": "Na cadeira do Lê",
+  "items": [
+    [
+      "Corte",
+      "Curto, longo ou só um ajuste? Mostre a referência e conte como você costuma arrumar o cabelo."
+    ],
+    [
+      "Barba",
+      "Converse sobre o comprimento e o desenho que você quer manter."
+    ],
+    [
+      "Acabamento",
+      "Consulte um horário para acertar os detalhes entre um corte e outro."
+    ]
+  ],
+  "address": "Av. Olmira Ortiz Patto, 580 - Jardim Baronesa, Taubaté - SP, 12091-240",
+  "number": "5512974079224",
+  "name": "Barbearia do Lê",
+  "slug": "barbearia-do-le-taubate",
+  "mode": "C"
+}

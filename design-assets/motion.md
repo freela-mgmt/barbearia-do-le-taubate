@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Assinatura ao centro, tríptico fotográfico e abertura progressiva do painel central. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.
